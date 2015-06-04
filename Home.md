@@ -4,7 +4,7 @@ Hi There!
 
 This wiki represented V1.0 of the 3D Carpentry course notes.
 
-All documents within this github repository have been published under the following creative commons license:
+All documents within this github repository have been published under the following license:
 
 Attribution 4.0 International (CC BY 4.0)
 
