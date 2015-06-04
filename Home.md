@@ -1,4 +1,4 @@
-# Welcome to 3D Carpentry
+# Welcome to 3D Carpentry!
 
 Hi There!
 
